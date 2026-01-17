@@ -1,0 +1,245 @@
+"use client";
+
+import { useState, useLayoutEffect } from 'react';
+
+// 画布宽高比
+const CANVAS_ASPECT_RATIO = 2.25;
+// 设计时的画布宽度
+const DESIGN_WIDTH = 411;
+
+export function MyCard() {
+  const [cardWidth, setCardWidth] = useState(DESIGN_WIDTH);
+  const cardHeight = cardWidth * CANVAS_ASPECT_RATIO;
+
+  // 响应式尺寸计算（可选：取消注释以启用响应式）
+  // useLayoutEffect(() => {
+  //   const updateSize = () => {
+  //     const width = Math.max(265, window.innerWidth * 0.2000);
+  //     setCardWidth(width);
+  //   };
+  //   updateSize();
+  //   window.addEventListener('resize', updateSize);
+  //   return () => window.removeEventListener('resize', updateSize);
+  // }, []);
+
+  return (
+    <div style={{
+      position: 'relative',
+      width: cardWidth,
+      height: cardHeight,
+      overflow: 'hidden',
+      borderRadius: 12
+    }}>
+      
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.0050}px`,
+          top: `${cardHeight * 0.0022}px`,
+          width: `${cardWidth * 0.9900}px`,
+          height: `${cardWidth * 2.2400}px`,
+          backgroundColor: "#0a1dc7",
+          borderRadius: "17px",
+          opacity: 1
+        }} />
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.0200}px`,
+          top: `${cardHeight * 0.0000}px`,
+          width: `${cardWidth * 0.9600}px`,
+          height: `${cardWidth * 2.2500}px`,
+          borderRadius: "0px",
+          opacity: 1,
+          overflow: "hidden"
+        }}>
+          {/* 图片路径: /images/21.png */}
+          <img 
+            src="/images/21.png" 
+            alt="" 
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.5056}px`,
+          top: `${cardHeight * 0.7675}px`,
+          width: `${cardWidth * 0.0500}px`,
+          height: `${cardWidth * 0.0500}px`,
+          backgroundColor: "#FF4D00",
+          borderRadius: "50%",
+          opacity: 1
+        }} />
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1500}px`,
+          top: `${cardHeight * 0.6200}px`,
+          width: `${cardWidth * 0.1500}px`,
+          height: `${cardWidth * 0.1500}px`,
+          backgroundColor: "#FF4D00",
+          borderRadius: "50%",
+          opacity: 1
+        }} />
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.5600}px`,
+          top: `${cardHeight * 0.7900}px`,
+          width: `${cardWidth * 0.4300}px`,
+          height: `${cardWidth * 0.4200}px`,
+          borderRadius: "0px",
+          opacity: 1,
+          overflow: "hidden"
+        }}>
+          {/* 图片路径: /images/4cc729e09afa32e7253cb72fff77580c.png */}
+          <img 
+            src="/images/4cc729e09afa32e7253cb72fff77580c.png" 
+            alt="" 
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.7850}px`,
+          top: `${cardHeight * 0.2964}px`,
+          width: `${cardWidth * 0.0600}px`,
+          height: `${cardWidth * 0.0600}px`,
+          backgroundColor: "#FF4D00",
+          borderRadius: "50%",
+          opacity: 1
+        }} />
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1650}px`,
+          top: `${cardHeight * 0.3600}px`,
+          width: `${cardWidth * 0.6700}px`,
+          height: `${cardWidth * 0.3500}px`,
+          backgroundColor: "#e5f94e",
+          borderRadius: "6px",
+          opacity: 1
+        }} />
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1150}px`,
+          top: `${cardHeight * 0.2450}px`,
+          fontSize: `${cardWidth * 0.0500}px`,
+          color: "#000000",
+          fontWeight: "normal",
+          fontFamily: "Inter, system-ui, sans-serif",
+          opacity: 1,
+          whiteSpace: "pre-wrap"
+        }}>
+          NAME
+朱康智
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1075}px`,
+          top: `${cardHeight * 0.0700}px`,
+          fontSize: `${cardWidth * 0.1500}px`,
+          color: "#000000",
+          fontWeight: "900",
+          fontFamily: "Inter, system-ui, sans-serif",
+          letterSpacing: "-0.04em",
+          whiteSpace: "pre-wrap"
+        }}>
+          ABOUT ME
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1750}px`,
+          top: `${cardHeight * 0.1600}px`,
+          width: `${cardWidth * 0.6700}px`,
+          height: `${cardWidth * 0.8000}px`,
+          borderRadius: "0px",
+          opacity: 1,
+          overflow: "hidden"
+        }}>
+          {/* 图片路径: /images/12.png */}
+          <img 
+            src="/images/12.png" 
+            alt="" 
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1150}px`,
+          top: `${cardHeight * 0.5850}px`,
+          fontSize: `${cardWidth * 0.0750}px`,
+          color: "#ffffff",
+          fontWeight: "normal",
+          fontFamily: "Inter, system-ui, sans-serif",
+          opacity: 1,
+          whiteSpace: "pre-wrap"
+        }}>
+          SKILL
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.5600}px`,
+          top: `${cardHeight * 0.5850}px`,
+          fontSize: `${cardWidth * 0.0750}px`,
+          color: "#ffffff",
+          fontWeight: "normal",
+          fontFamily: "Inter, system-ui, sans-serif",
+          opacity: 1,
+          whiteSpace: "pre-wrap"
+        }}>
+          Intended Position
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1150}px`,
+          top: `${cardHeight * 0.6700}px`,
+          fontSize: `${cardWidth * 0.0750}px`,
+          color: "#ffffff",
+          fontWeight: "normal",
+          fontFamily: "Inter, system-ui, sans-serif",
+          opacity: 1,
+          whiteSpace: "pre-wrap"
+        }}>
+          PAINTING
+BLENDER
+COMFYUI
+AI   CODE
+
+
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.5600}px`,
+          top: `${cardHeight * 0.7150}px`,
+          fontSize: `${cardWidth * 0.0750}px`,
+          color: "#ffffff",
+          fontWeight: "normal",
+          fontFamily: "Inter, system-ui, sans-serif",
+          opacity: 1,
+          whiteSpace: "pre-wrap"
+        }}>
+          AI Engineer
+AIGC
+        </div>
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1649}px`,
+          top: `${cardHeight * 0.1650}px`,
+          width: `${cardWidth * 0.0800}px`,
+          height: `${cardWidth * 0.0800}px`,
+          backgroundColor: "#FF4D00",
+          borderRadius: "50%",
+          opacity: 1
+        }} />
+        <div style={{
+          position: "absolute",
+          left: `${cardWidth * 0.1200}px`,
+          top: `${cardHeight * 0.5300}px`,
+          fontSize: `${cardWidth * 0.0450}px`,
+          color: "#ffffff",
+          fontWeight: "normal",
+          fontFamily: "Inter, system-ui, sans-serif",
+          opacity: 1,
+          whiteSpace: "pre-wrap"
+        }}>
+          Creative developer
+        </div>
+    </div>
+  );
+}
