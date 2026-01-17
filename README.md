@@ -2,6 +2,8 @@
 
 这是一个基于 React/Next.js 的可视化页面设计器，支持拖拽排版、图层管理，并可将设计结果导出为 React 代码或 PNG 图片。
 
+![Page Builder Screenshot](public/images/screenshot.png)
+
 ## ✨ 功能特点
 - **可视化操作**: 拖拽式界面，所见即所得。
 - **图层管理**: 支持文本、图片、形状等多种图层，可自由调整层级。
